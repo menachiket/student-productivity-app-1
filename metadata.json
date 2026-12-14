@@ -1,0 +1,6 @@
+{
+  "name": "Student Productivity",
+  "description": "An Apple-inspired minimalist student productivity web app for managing tasks, study sessions, habits, daily routines, goals, and real analytics offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
